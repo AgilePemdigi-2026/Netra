@@ -379,8 +379,6 @@ erDiagram
     FASILITAS_PUBLIK ||--o{ DETEKSI : terkait
 ```
 
-> *Diagram mengacu pada Physical Data Model di dokumen SRS v1.0. Skema aktual di Supabase dapat berbeda seiring perkembangan implementasi.*
-
 ---
 
 <a id="sprint"></a>
@@ -454,7 +452,7 @@ Seluruh anggota berkolaborasi dalam perencanaan, implementasi, pengujian, dan do
 [![Issues](https://img.shields.io/badge/GitHub-Issues-13A89E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AgilePemdigi-2026/Netra/issues)
 [![AI Training History](https://img.shields.io/badge/AI-Training%20History-F5B700?style=for-the-badge&logo=python&logoColor=0B2545)](https://github.com/AgilePemdigi-2026/Netra/blob/main/ai/TRAINING_HISTORY.md)
 
-**Software Requirements Specification (SRS)** — *Netra: Sistem Pelayanan Aksesibilitas Publik Berbasis AI untuk Disabilitas Netra di Surabaya*, Versi 1.0 (disetujui), 18 Desember 2026, Kelompok 6, Universitas Airlangga.
+**Software Requirements Specification (SRS)** — *Netra: Sistem Pelayanan Aksesibilitas Publik Berbasis AI untuk Disabilitas Netra di Surabaya*
 
 <details>
 <summary><b>📖 Referensi</b></summary>
